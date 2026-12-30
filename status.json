@@ -1,0 +1,11 @@
+{
+  "name": "BasicAuthKit",
+  "note": "去重：已扫全部 status.json name 及 PromptProof/BrailleForge/LogVeil/SpanCalc/PyDeadwood/FlakePeek/ISBNKit，无功能重复（CookieForgeKit 为 Cookie、JwtForgeKit 为 JWT，本项目为 Basic Auth/.htpasswd）；web 搜索 GitHub 精确名 basicauthkit 无同名仓库命中，保留原名。本地完成待发布：46/46 测试全过（含全新复制目录复跑）；apr1/md5crypt 与 openssl 向量一致，bcrypt/SHA-crypt 仅格式校验；三语 README + MIT；3 条 Angular 提交，无远程、未推送",
+  "progress": 100,
+  "slug": "basicauthkit",
+  "stage": "待发布",
+  "tests_passed": 46,
+  "tests_total": 46,
+  "topic": "HTTP Basic Auth 工具（Authorization 头编解码、.htpasswd apr1/sha1/bcrypt 格式校验与零依赖生成、凭据校验、CLI）",
+  "updated_at": "2026-12-30T12:08:09+08:00"
+}
